@@ -48,7 +48,7 @@ This project automates attendance tracking using RFID-based identification. When
 ![Hardware Setup](Hardware-setup.jpeg)
 
 ### Attendance Records
-![Attendance Records](Attendance-records-RFID attendance sysytem.jpeg)
+![Attendance Records](Attendance-records-RFID attendance system.jpeg)
 
 ## Developer
 **Lavanya Gupta**  
