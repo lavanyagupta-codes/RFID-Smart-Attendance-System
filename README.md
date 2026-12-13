@@ -44,13 +44,13 @@ This project automates attendance tracking using RFID-based identification. When
 ## Project Gallery
 
 ### Hardware Setup
-![RFID Hardware Setup](hardware-setup.jpg)
+![RFID Hardware Setup](Hardware-setup.jpg)
 
 ### LCD Display
 ![LCD Attendance Display](lcd-display.jpg)
 
 ### Attendance Records
-![Google Sheets Attendance](attendance-records.jpg)
+![Google Sheets Attendance](attendance-records-RFID-attendance.jpg)
 ## Developer
 **Lavanya Gupta**  
 BCA Student | Aspiring Software Engineer
