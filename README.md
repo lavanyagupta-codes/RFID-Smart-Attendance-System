@@ -5,6 +5,19 @@ An automated attendance management system built using Arduino Uno, RC522 RFID re
 ## Project Overview
 This project automates attendance tracking using RFID-based identification. When a registered RFID card is scanned, the system identifies the user and records attendance digitally.
 
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[RFID Card] --> B[RC522 RFID Reader]
+    B --> C[Arduino Uno]
+    C -->|USB Serial Communication| D[Python Script]
+    D --> E[Google Sheets]
+    C --> F[16x2 I2C LCD Display]
+```
+
+
 ## Technologies Used
 - Arduino Uno
 - RC522 RFID Reader
@@ -48,7 +61,7 @@ This project automates attendance tracking using RFID-based identification. When
 ![Hardware Setup](Hardware-setup.jpeg)
 
 ### Attendance Records
-![Attendance Records](Attendace-records-RFID attendance system.jpeg)
+![Attendance Records](Attendance-records-RFID attendance system.jpeg)
 
 ## Developer
 **Lavanya Gupta**  
