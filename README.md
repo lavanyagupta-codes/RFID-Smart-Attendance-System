@@ -39,18 +39,17 @@ This project automates attendance tracking using RFID-based identification. When
 - Improved duplicate-entry management
 - User management interface
 - Attendance report generation
-
 ## Project Gallery
-## Project Gallery
-
-### Hardware Setup
-Hardware-setup.jpg
 
 ### LCD Display
-lcd-display.jpg
+![LCD Display](lcd-display.jpeg)
+
+### Hardware Setup
+![Hardware Setup](Hardware-setup.jpeg)
 
 ### Attendance Records
-attendance-records-RFID-attendance.jpg
+![Attendance Records](Attendance-records-RFID attendance system.jpeg)
+
 ## Developer
 **Lavanya Gupta**  
 BCA Student | Aspiring Software Engineer
